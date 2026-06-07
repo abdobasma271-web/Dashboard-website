@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="assets/css/bootstrap.css">
+    <link rel="stylesheet" href="assets/css/custom.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+    <div class="main-wrapper">
+        <nav class="fixed-top">
+            <header class="header d-flex justify-content-between py-1">
+                <div class="right-header d-flex align-items-center gap-3">
+                    <div class="logo d-none d-md-block">
+                        <a href="">كافة الطلاب </a>
+                    </div>
+                    <div class="px-3">
+                        <a href="#"> <i class="fa-solid fa-chart-bar" id="sidebar-toggle"></i></a>
+                    </div>
+                </div>
+                <form action="" class="d-none d-md-block">
+                    <input type="text" class="form-control" placeholder="ابحث عن المنتج">
+                </form>
+
+
+                <div class="left-header d-flex align-items-center gap-3 ">
+                    <div class="icons d-flex gap-3">
+                        <a href=""><i class="fa-regular fa-comment"></i></a>
+                        <a href=""><i class="fa-regular fa-envelope"></i></a>
+                        <a class="position-relative bell" href=""><i class="fa-regular fa-bell"></i></a>
+                        <a href=""><i class="fa-regular fa-comment"></i></a>
+                    </div>
+                    <div class="avatar">
+                        <img src="assets/images/baraa.jpg" alt="n">
+                    </div>
+                   <a data-bs-toggle="offcanvas" href="#onlin-user"><i
+                            class="fa-solid fa-bars-staggered active-users"></i></a>
+                </div>
+            </header>
+        </nav>
+        <!-- sidebar -->
+        <div class="sidebar" id="sidebar"> 
+            <div class="profile">
+                <img width="50" src="assets/images/baraa.jpg" alt="c">
+                <h3>  Baraa Atrash </h3>
+            </div>
+            <ul class="ul-sidebar">
+                <li class="mb-2 active">
+                    <i class="fa-solid fa-house-user fs-5"></i>
+                    <a href="index.html" class="b-m-r-10">الصفحة الرئيسية</a>
+                </li>
+                <li class="mb-2 ">
+                    <i class="fa-brands fa-discourse"></i>
+                    <a href="" class="b-m-r-10">  الكورسات المتوفرة</a>
+                </li>
+                <li class="mb-2 ">
+                    <i class="fa-solid fa-landmark"></i>
+                    <a href="" class="b-m-r-10">الصفوف </a>
+                </li>
+                <li class="mb-2 ">
+                    <i class="fa-solid fa-book"></i>
+                    <a href="" class="b-m-r-10"> الكتب الدراسية</a>
+                </li>
+                <li class="mb-2 ">
+                    <i class="fa-solid fa-users"></i>
+                    <a href="students.html" class="b-m-r-10">كافة الطلاب </a>
+                </li>
+                <li class="mb-2 ">
+                    <i class="fa-solid fa-person-chalkboard"></i>
+                    <a href="" class="b-m-r-10"> المدرسين</a>
+                </li>
+                 <li class="mb-2 ">
+                    <i class="fa-solid fa-person-chalkboard"></i>
+                    <a href="blog.html" class="b-m-r-10"> المدونة</a>
+                </li>
+                <li class="mb-2 ">
+                    <i class="fa-solid fa-user"></i>
+                    <a href="" class="b-m-r-10">المستخدمين </a>
+                </li>
+                <li class="mb-2 ">
+                    <i class="fa-solid fa-gear"></i>
+                    <a href="" class="b-m-r-10">الإعدادات </a>
+                </li>
+                <li class="mb-2 ">
+                    <i class="fa-solid fa-key"></i>
+                    <a href="" class="b-m-r-10">الصلاحيات </a>
+                </li>
+
+            </ul>
+        </div>
+        <!-- content -->
+        <div class="content p-3" id="content">
+            <div class="inner-content p-1">
+                <div class="container-fluid">
+                    <h4>كافة الطلاب</h4>
+                    <div class="row">
+                        <div class="col">
+                            <div class="card baraa-card">
+
+                                <button type="button" class="btn btn-primary bbt mb-2" data-bs-toggle="modal"
+                                    data-bs-target="#add-student">
+                                    إضافة طالب جديد
+                                </button>
+                                <table id="example" class="table table-hover display baraa-table">
+                                    <thead>
+                                        <tr>
+                                            <th scope="col">التسلسل</th>
+                                            <th scope="col">اسم الطالب</th>
+                                            <th scope="col">رقم الهاتف</th>
+                                            <th scope="col">البريد</th>
+                                            <th scope="col">الحالة</th>
+                                            <th scope="col">الصورة</th>
+                                            <th scope="col">العمليات</th>
+
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <th scope="row">1</th>
+                                            <td class="b-td"> أحمد العثمان</td>
+                                            <td> 00963381257</td>
+                                            <td>ahmadd@gmail.com</td>
+                                            <td>
+                                                <div style="width: 10px; height: 10px;"
+                                                    class="spinner-grow text-success" role="status">
+                                                    <span class="visually-hidden">Loading...</span>
+                                                </div>
+                                                فعال
+                                            </td>
+                                            <td><img width="50" class="rounded-circle" src="assets/images/a1.jpg"
+                                                    alt=""></td>
+                                            <td>
+                                                <a href="" class="btn btn-sm t-b" data-bs-toggle="modal"
+                                                    data-bs-target="#delet-student">حذف</a>
+                                                <a href="" class="btn btn-sm t-b" data-bs-toggle="modal"
+                                                    data-bs-target="#edit-student">تعديل</a>
+                                                <a href="" class="btn btn-sm t-b">تفاصيل</a>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th scope="row">1</th>
+                                            <td> إياد طرشة</td>
+                                            <td> 00187662536</td>
+                                            <td>eyad@gmail.com</td>
+                                            <td>
+                                                <div style="width: 10px; height: 10px;"
+                                                    class="spinner-grow text-success" role="status">
+                                                    <span class="visually-hidden">Loading...</span>
+                                                </div>
+                                                فعال
+                                            </td>
+                                            <td><img width="50" class="rounded-circle" src="assets/images/a2.jpg"
+                                                    alt=""></td>
+                                            <td>
+
+                                                <a href="" class="btn btn-sm t-b data-bs-toggle=" modal
+                                                    data-bs-target="#delet-student">حذف</a>
+                                                <a href="" class="btn btn-sm t-b" data-bs-toggle="modal"
+                                                    data-bs-target="#edit-student">تعديل</a>
+                                                <a href="" class="btn btn-sm t-b">تفاصيل</a>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th scope="row">1</th>
+                                            <td> سمية كنجو</td>
+                                            <td> 002233774</td>
+                                            <td>somaia@gmail.com</td>
+                                            <td>
+                                                <div style="width: 10px; height: 10px;" class="spinner-grow text-denger"
+                                                    role="status">
+                                                    <span class="visually-hidden">Loading...</span>
+                                                </div>
+                                                غير فعال
+                                            </td>
+                                            <td><img width="50" class="rounded-circle" src="assets/images/aa2.jpg"
+                                                    alt=""></td>
+                                            <td>
+                                                <a href="" class="btn btn-sm t-b" data-bs-toggle="modal"
+                                                    data-bs-target="#delet-student">حذف</a>
+                                                <a href="" class="btn btn-sm t-b" data-bs-toggle="modal"
+                                                    data-bs-target="#edit-student">تعديل</a>
+                                                <a href="" class="btn btn-sm t-b">تفاصيل</a>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th scope="row">1</th>
+                                            <td> سعاد دغيم</td>
+                                            <td> 00963381257</td>
+                                            <td>soad@gmail.com</td>
+                                            <td>
+                                                <div style="width: 10px; height: 10px;"
+                                                    class="spinner-grow text-success" role="status">
+                                                    <span class="visually-hidden">Loading...</span>
+                                                </div>
+                                                فعال
+                                            </td>
+                                            <td><img width="50" class="rounded-circle" src="assets/images/aa3.jpg"
+                                                    alt=""></td>
+                                            <td>
+                                                <a href="" class="btn btn-sm t-b" data-bs-toggle="modal"
+                                                    data-bs-target="#delet-student">حذف</a>
+                                                <a href="" class="btn btn-sm t-b" data-bs-toggle="modal"
+                                                    data-bs-target="#edit-student">تعديل</a>
+                                                <a href="" class="btn btn-sm t-b">تفاصيل</a>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th scope="row">1</th>
+                                            <td> أحمد فاضل</td>
+                                            <td> 0099817542</td>
+                                            <td>ahmadd@gmail.com</td>
+                                            <td>
+                                                <div style="width: 10px; height: 10px;"
+                                                    class="spinner-grow text-success" role="status">
+                                                    <span class="visually-hidden">Loading...</span>
+                                                </div>
+                                                فعال
+                                            </td>
+                                            <td><img width="50" class="rounded-circle" src="assets/images/a4.jpg"
+                                                    alt=""></td>
+                                            <td>
+                                                <a href="" class="btn btn-sm t-b" data-bs-toggle="modal"
+                                                    data-bs-target="#delet-student">حذف</a>
+                                                <a href="" class="btn btn-sm t-b" data-bs-toggle="modal"
+                                                    data-bs-target="#edit-student" data-bs-toggle="modal"
+                                                    data-bs-target="#delet-student">تعديل</a>
+                                                <a href="" class="btn btn-sm t-b">تفاصيل</a>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th scope="row">1</th>
+                                            <td> زهرة عثمان</td>
+                                            <td> 00963381257</td>
+                                            <td>zahra@gmail.com</td>
+                                            <td class="fs-10">
+                                                <div style="width: 10px; height: 10px;" class="spinner-grow text-denger"
+                                                    role="status">
+                                                    <span class="visually-hidden">Loading...</span>
+                                                </div>
+                                                غير فعال
+                                            </td>
+                                            <td><img width="50" class="rounded-circle" src="assets/images/aa4.jpg"
+                                                    alt=""></td>
+                                            <td>
+                                                <a href="" class="btn btn-sm t-b" data-bs-toggle="modal"
+                                                    data-bs-target="#delet-student">حذف</a>
+                                                <a href="" class="btn btn-sm t-b" data-bs-toggle="modal"
+                                                    data-bs-target="#edit-student">تعديل</a>
+                                                <a href="" class="btn btn-sm t-b">تفاصيل</a>
+                                            </td>
+                                        </tr>
+                                         <tr>
+                                            <th scope="row">1</th>
+                                            <td> زهرة عثمان</td>
+                                            <td> 00963381257</td>
+                                            <td>zahra@gmail.com</td>
+                                            <td class="fs-10">
+                                                <div style="width: 10px; height: 10px;" class="spinner-grow text-denger"
+                                                    role="status">
+                                                    <span class="visually-hidden">Loading...</span>
+                                                </div>
+                                                غير فعال
+                                            </td>
+                                            <td><img width="50" class="rounded-circle" src="assets/images/aa4.jpg"
+                                                    alt=""></td>
+                                            <td>
+                                                <a href="" class="btn btn-sm t-b" data-bs-toggle="modal"
+                                                    data-bs-target="#delet-student">حذف</a>
+                                                <a href="" class="btn btn-sm t-b" data-bs-toggle="modal"
+                                                    data-bs-target="#edit-student">تعديل</a>
+                                                <a href="" class="btn btn-sm t-b">تفاصيل</a>
+                                            </td>
+                                        </tr>
+                                         <tr>
+                                            <th scope="row">1</th>
+                                            <td> زهرة عثمان</td>
+                                            <td> 00963381257</td>
+                                            <td>zahra@gmail.com</td>
+                                            <td class="fs-10">
+                                                <div style="width: 10px; height: 10px;" class="spinner-grow text-denger"
+                                                    role="status">
+                                                    <span class="visually-hidden">Loading...</span>
+                                                </div>
+                                                غير فعال
+                                            </td>
+                                            <td><img width="50" class="rounded-circle" src="assets/images/aa4.jpg"
+                                                    alt=""></td>
+                                            <td>
+                                                <a href="" class="btn btn-sm t-b" data-bs-toggle="modal"
+                                                    data-bs-target="#delet-student">حذف</a>
+                                                <a href="" class="btn btn-sm t-b" data-bs-toggle="modal"
+                                                    data-bs-target="#edit-student">تعديل</a>
+                                                <a href="" class="btn btn-sm t-b">تفاصيل</a>
+                                            </td>
+                                        </tr>
+
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+
+    <!-- start add student -->
+
+    <div class="modal fade" id="add-student" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="exampleModalLabel">إضافة طالب جديد </h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+
+                    <form>
+                        <div class="row">
+                            <div class="mb-3 col">
+                                <label class="form-label"> اسم الطالب</label>
+                                <input type="text" class="form-control">
+                            </div>
+                            <div class="mb-3 col">
+                                <label class="form-label"> البريد الالكتروني</label>
+                                <input type="email" class="form-control" placeholder="@gmail.com">
+                            </div>
+
+                        </div>
+
+                        <div class="row">
+                            <div class="mb-3 col">
+                                <label class="form-label"> رقم الهاتف</label>
+                                <input type="text" class="form-control">
+                            </div>
+
+                            <div class="mb-3 col">
+                                <label class="form-label"> رقم الطالب</label>
+                                <input type="text" class="form-control">
+                            </div>
+                        </div>
+
+                        <div class="mb-3 col">
+                            <label class="form-label">اختيار صورة </label>
+                            <input type="file" class="form-control">
+                        </div>
+                </div>
+                </form>
+
+
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-danger" data-bs-dismiss="modal">Close</button>
+                <button type="button" class="btn btn-primary"> حفظ بيانات الطالب</button>
+            </div>
+        </div>
+    </div>
+    </div>
+
+    <!-- end add student -->
+
+
+
+    <!-- start edit student -->
+
+    <div class="modal fade" id="edit-student" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="exampleModalLabel"> تعديل بيانات الطالب </h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+
+                    <form>
+                        <div class="row">
+                            <div class="mb-3 col">
+                                <label class="form-label"> اسم الطالب</label>
+                                <input type="text" class="form-control">
+                            </div>
+                            <div class="mb-3 col">
+                                <label class="form-label"> البريد الالكتروني</label>
+                                <input type="email" class="form-control" placeholder="@gmail.com">
+                            </div>
+
+                        </div>
+
+                        <div class="row">
+                            <div class="mb-3 col">
+                                <label class="form-label"> رقم الهاتف</label>
+                                <input type="text" class="form-control">
+                            </div>
+
+                            <div class="mb-3 col">
+                                <label class="form-label"> رقم الطالب</label>
+                                <input type="text" class="form-control">
+                            </div>
+                        </div>
+
+                        <div class="mb-3 col">
+                            <label class="form-label">اختيار صورة </label>
+                            <input type="file" class="form-control">
+                        </div>
+                </div>
+                </form>
+
+
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-danger" data-bs-dismiss="modal">Close</button>
+                <button type="button" class="btn btn-primary"> حفظ التعديل</button>
+            </div>
+        </div>
+    </div>
+    </div>
+
+    <!-- end edit student -->
+
+
+
+    <!-- start delet student -->
+
+    <div class="modal fade" id="delet-student" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="exampleModalLabel">حذف الطالب من الجدول </h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+
+                    <form>
+
+
+                        <div class="alert alert-danger">
+                            هل أنت متأكد من عملية الحذف ؟؟
+                        </div>
+                    </form>
+
+
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-danger" data-bs-dismiss="modal">Close</button>
+                    <button type="button" class="btn btn-primary"> حذف</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- end delet student -->
+
+
+
+
+     <!-- meneu of user online -->
+
+        <div class="offcanvas offcanvas-end" tabindex="-1" id="onlin-user" aria-labelledby="offcanvasExampleLabel">
+            <div class="offcanvas-header">
+                <h5 class="offcanvas-title" id="offcanvasExampleLabel">الأشخاص المتصلين</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+            </div>
+            <div class="offcanvas-body">
+                <div class="items-menu mb-2">
+                    <div class="user-info position-relative">
+                        <div style="width: 10px; height: 10px;" class="spinner-grow text-success c-online"
+                            role="status">
+                            <span class="visually-hidden">Loading...</span>
+                        </div>
+                        <img width="50" src="assets/images/a1.jpg" alt="">
+                        <h4>أحمد العثمان</h4>
+
+                    </div>
+
+                    <div class="user-contact">
+                        <i class="fa-brands fa-whatsapp watsapp-user"></i>
+                        <i class="fa-brands fa-facebook-messenger  mesenger-user"></i>
+                        <i class="fa-brands fa-instagram insta-user"></i>
+                    </div>
+
+                </div>
+                <div class="items-menu mb-2">
+                    <div class="user-info position-relative">
+                        <div style="width: 10px; height: 10px;" class="spinner-grow text-success c-online"
+                            role="status">
+                            <span class="visually-hidden">Loading...</span>
+                        </div>
+                        <img width="50" src="assets/images/a2.jpg" alt="">
+                        <h4>إياد طرشة</h4>
+
+                    </div>
+
+                    <div class="user-contact">
+                        <i class="fa-brands fa-whatsapp watsapp-user"></i>
+                        <i class="fa-brands fa-facebook-messenger  mesenger-user"></i>
+                        <i class="fa-brands fa-instagram insta-user"></i>
+                    </div>
+
+                </div>
+                <div class="items-menu mb-2">
+                    <div class="user-info position-relative">
+                        <div style="width: 10px; height: 10px;" class="spinner-grow text-success c-online"
+                            role="status">
+                            <span class="visually-hidden">Loading...</span>
+                        </div>
+                        <img width="50" src="assets/images/aa2.jpg" alt="">
+                        <h4>سمية كنجو</h4>
+
+                    </div>
+
+                    <div class="user-contact">
+                        <i class="fa-brands fa-whatsapp watsapp-user"></i>
+                        <i class="fa-brands fa-facebook-messenger  mesenger-user"></i>
+                        <i class="fa-brands fa-instagram insta-user"></i>
+                    </div>
+
+                </div>
+                <div class="items-menu mb-2">
+                    <div class="user-info position-relative">
+                        <div style="width: 10px; height: 10px;" class="spinner-grow text-success c-online"
+                            role="status">
+                            <span class="visually-hidden">Loading...</span>
+                        </div>
+                        <img width="50" src="assets/images/aa3.jpg" alt="">
+                        <h4>سعاد دغيم</h4>
+
+                    </div>
+
+                    <div class="user-contact">
+                        <i class="fa-brands fa-whatsapp watsapp-user"></i>
+                        <i class="fa-brands fa-facebook-messenger  mesenger-user"></i>
+                        <i class="fa-brands fa-instagram insta-user"></i>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+    <script src="assets/js/datatables.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/apexcharts"></script>
+    <script src="assets/js/charts.js"></script>
+    <script src="assets/js/bootstrap.js"></script>
+    <script src="assets/js/script.js"></script>
+    <script src="assets/js/respon.js"></script>
+</body>
+
+</html>

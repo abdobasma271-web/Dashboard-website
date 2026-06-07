@@ -1,0 +1,425 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&family=Tajawal:wght@200;300;400;500;700;800;900&display=swap');
+
+:root {
+    --main-color: #9C8CFC;
+    --secuond-color: #ddd7fe;
+    --third-color: #F8F7FF;
+    --border-color: #5848E5;
+    --text-color: #2B2B2B;
+    --btn-color: #baaff5;
+}
+
+body {
+    direction: rtl;
+    font-family: cairo;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+header {
+    background-color: white;
+    box-shadow: 3px 3px 3px #cccccc89;
+}
+
+i {
+    border: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+.logo {
+    width: 250px;
+    text-align: center;
+    border-left: 1px solid #ccc;
+}
+
+.logo a {
+    font-size: 20px;
+    color: black;
+    font-weight: bold;
+}
+
+.bell::after {
+    position: absolute;
+    content: "5";
+    background-color: red;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    color: white;
+    font-size: 10px;
+    top: -5px;
+    right: -5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* sidebar */
+.sidebar {
+    width: 250px;
+    background-color: rgb(0, 0, 0);
+    height: 100vh;
+    position: fixed;
+    overflow: hidden;
+    transition: 0.5s;
+    overflow-y: scroll;
+    z-index: 10000;
+}
+
+.profile {
+    padding-top: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.profile img {
+    border-radius: 50%;
+    border: 1px solid #ccc;
+    padding: 2px;
+}
+
+.profile h3 {
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.ul-sidebar {
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+.ul-sidebar li {
+    cursor: pointer;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.ul-sidebar li:hover {
+    cursor: pointer;
+    background-color: #7a7979;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.active {
+    background-color: #d1d1d2;
+}
+
+.ul-sidebar li a,
+.ul-sidebar li i {
+    color: white
+}
+
+/* sidebar */
+
+
+/* content */
+.content {
+    background-color: var(--third-color);
+    height: 100vh;
+    margin-right: 250px;
+    margin-top: 55px;
+    transition: 0.5s;
+}
+
+@media(max-width:767px) {
+    .sidebar {
+        width: 250px;
+        right: -250px;
+    }
+
+    .content {
+        margin-right: 0;
+    }
+}
+
+.avatar img {
+    width: 40px;
+    border-radius: 50%;
+    border: 1px solid #ccc;
+}
+
+.icons i,
+.active-users {
+    font-size: 20px;
+    color: var(--text-color)
+}
+
+/* content */
+
+.stat {
+    margin-bottom: 8px;
+    height: 160px;
+    padding: 10px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 3.5px solid var(--border-color);
+    background-color: var(--secuond-color);
+
+
+}
+
+.stat h3 {
+    color: var(--text-color);
+    font-family: Almarai;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+.stat h4 {
+    color: var(--text-color);
+    font-family: Almarai;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.stat p {
+    font-family: Almarai;
+    color: var(--text-color);
+    font-size: 16px;
+}
+
+.stat i {
+    padding-left: 10px;
+    font-size: 18px;
+}
+.chart1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 5px;
+}
+
+
+
+/*student*/
+.baraa-card {
+    background-color: var(--secuond-color);
+    padding: 3px;
+}
+
+.bbt {
+    background-color: var(--main-color);
+    padding-bottom: 15px;
+    padding-top: 15px;
+    margin-bottom: 1px;
+    margin-top: 3px;
+    margin-left: 2px;
+    margin-right: 2px;
+    font-size: 22px;
+    font-weight: 700;
+    color: white;
+    border: 1px solid var(--border-color);
+
+}
+
+.bbt:hover {
+    background-color: #baaff5;
+    color: white;
+    border: 1px solid rgb(33, 13, 49);
+}
+.bbt:active {
+    background-color: #baaff5 !important;
+    color: white !important;
+    border: 1px solid rgb(33, 13, 49) !important;
+}
+
+
+
+.t-b {
+    background-color: var(--secuond-color);
+    padding: 5px;
+}
+
+.t-b:hover {
+    background-color: hwb(271 67% 7% / 0.482);
+}
+
+
+@media(max-width:767px) {
+    .t-b {
+        margin-top: 2px;
+    }
+
+}
+
+
+/* menu of online users */
+
+.items-menu {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px;
+    background-color: var(--secuond-color);
+    border: 1px solid var(--border-color);
+    border-radius: 5px;
+}
+
+.user-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+}
+
+.user-info img {
+    width: 60px;
+    border: 1px solid rgb(0, 0, 0);
+    border-radius: 10%;
+}
+
+.user-info h4 {
+    font-size: 18px;
+    font-weight: bold;
+
+}
+
+.user-contact {
+    font-size: 23px;
+    gap: 15px;
+
+}
+
+.user-contact i {
+    transition: 0.5s;
+
+}
+
+.user-contact i:hover {
+    transform: scale(1.2);
+    cursor: pointer;
+}
+
+.watsapp-user {
+    color: rgb(76, 146, 76);
+}
+
+.mesenger-user {
+    color: rgb(78, 78, 254);
+}
+
+.insta-user {
+    color: rgb(230, 38, 140);
+}
+
+.c-online {
+    position: absolute;
+    top: -3px;
+    right: -6px;
+}
+
+/* end menu */
+
+
+/* start messeges menu */
+
+.messeges-ccontainer {
+    cursor: pointer;
+}
+
+.messeges-area {
+    background-color: white;
+    width: 250px;
+    border-bottom: solid 1px var(--border-color);
+    border-radius: 5px;
+    top: 40px;
+    left: -30px;
+    /* overflow: hidden; */
+    display: none;
+}
+
+.messeges-area li {
+    padding: 8px;
+    border: solid 0.5px #eee;
+}
+
+.messeges-area li:hover {
+    background-color: #eee;
+}
+
+.messeges-area h3 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #6d58e1;
+    color: white;
+    padding: 8px;
+    font-size: 18px;
+    font-weight: bold;
+    position: relative;
+}
+
+.head-messeges::after {
+
+    position: absolute;
+    content: "";
+    top: -32px;
+    left: 25px;
+    border: 16px solid;
+
+    border-color: transparent transparent #6d58e1 transparent;
+}
+
+.items-messege img {
+    width: 50px;
+    border-radius: 50%;
+    border: solid 1px #eee;
+}
+
+.items-messege h2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 22px;
+}
+
+.messeges-area li i {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-left: 8px;
+    color: rgb(12, 156, 12);
+}
+
+/* end messeges menu */
+
+
+
+
+
+
+/* ---------------------------------------------- */
+#sidebar::-webkit-scrollbar {
+    width: 8px;
+}
+
+#sidebar::-webkit-scrollbar-track {
+    background-color: #a2a0a0;
+}
+
+#sidebar::-webkit-scrollbar-thumb {
+    background-color: aliceblue;
+    border-radius: 10px;
+}
+
+#sidebar::-webkit-scrollbar-thumb:hover {
+    background-color: bisque;
+}
+
+
+
+#chart1 {
+    height: 350px !important;
+}
